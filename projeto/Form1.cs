@@ -15,16 +15,21 @@ namespace projeto
         public Form1()
         {
             InitializeComponent();
+
+            txtUtilizador.Text = "Digite o seu utilizador";
+            txtUtilizador.ForeColor = Color.Gray;
+
+            txtPalavraPasse.Text = "Digite a sua palavra-passe";
+            txtPalavraPasse.ForeColor = Color.Gray;
+
+            txtPalavraPasse.PasswordChar = '\0';
         }
 
-        public struct Dados
-        {
-            public string Utilizador;
-            public string PalavraPasse;
-        }
+        // variaveis de usuario e palavra passe MAXIMO 10 USUARIOS
+        public static string[] utilizador = new string[10];
+        public static string[] palavraPasse = new string[10];
 
-        Dados[] dados = new Dados[10];
-        int contador = 0;
+        public static int contador = 0;
 
 
         private void txtUtilizador_enter(object sender, EventArgs e)
@@ -51,6 +56,7 @@ namespace projeto
             {
                 txtPalavraPasse.Text = "";
                 txtPalavraPasse.ForeColor = Color.Black;
+                txtPalavraPasse.PasswordChar = '•';
             }
         }
 
@@ -60,6 +66,7 @@ namespace projeto
             {
                 txtPalavraPasse.Text = "Digite a sua palavra-passe";
                 txtPalavraPasse.ForeColor = Color.Gray;
+                txtPalavraPasse.PasswordChar = '\0';
             }
         }
 
@@ -84,16 +91,15 @@ namespace projeto
 
         private void buttonEntrar_Click(object sender, EventArgs e)
         {
-            bool encontrado = false;
-            foreach (Dados u in dados)
+           for(int i = 0; i < contador; i++)
             {
-                if (u.Utilizador == txtUtilizador.Text && u.PalavraPasse == txtPalavraPasse.Text)
+                if (txtUtilizador.Text == utilizador[i] && txtPalavraPasse.Text == palavraPasse[i])
                 {
-                    encontrado = true;
-                    break;
+                    MessageBox.Show("Login bem-sucedido!");
+                    return;
                 }
             }
-            // passar para o formulario de menu 
+            MessageBox.Show("Utilizador ou palavra-passe incorretos.");
         }
     }
 }

@@ -129,6 +129,7 @@
             this.picMostrarSenha.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picMostrarSenha.TabIndex = 12;
             this.picMostrarSenha.TabStop = false;
+            this.picMostrarSenha.Click += new System.EventHandler(this.picMostrarSenha_Click);
             // 
             // pictureBox3
             // 
@@ -150,7 +151,7 @@
             this.button_SalvarDados.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button_SalvarDados.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button_SalvarDados.ForeColor = System.Drawing.Color.White;
-            this.button_SalvarDados.Location = new System.Drawing.Point(69, 363);
+            this.button_SalvarDados.Location = new System.Drawing.Point(72, 349);
             this.button_SalvarDados.Name = "button_SalvarDados";
             this.button_SalvarDados.Size = new System.Drawing.Size(281, 39);
             this.button_SalvarDados.TabIndex = 9;
@@ -173,7 +174,7 @@
             // txtPalavraPasse
             // 
             this.txtPalavraPasse.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPalavraPasse.ForeColor = System.Drawing.Color.DarkGray;
+            this.txtPalavraPasse.ForeColor = System.Drawing.Color.Black;
             this.txtPalavraPasse.Location = new System.Drawing.Point(72, 289);
             this.txtPalavraPasse.Multiline = true;
             this.txtPalavraPasse.Name = "txtPalavraPasse";
@@ -186,7 +187,7 @@
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold);
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(49)))), ((int)(((byte)(87)))));
-            this.label2.Location = new System.Drawing.Point(137, 245);
+            this.label2.Location = new System.Drawing.Point(132, 246);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(162, 31);
             this.label2.TabIndex = 6;
@@ -215,13 +216,12 @@
             // txtUtilizador
             // 
             this.txtUtilizador.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.txtUtilizador.ForeColor = System.Drawing.Color.DarkGray;
+            this.txtUtilizador.ForeColor = System.Drawing.Color.Black;
             this.txtUtilizador.Location = new System.Drawing.Point(72, 188);
             this.txtUtilizador.Multiline = true;
             this.txtUtilizador.Name = "txtUtilizador";
             this.txtUtilizador.Size = new System.Drawing.Size(281, 35);
             this.txtUtilizador.TabIndex = 0;
-            this.txtUtilizador.TextChanged += new System.EventHandler(this.txtUtilizador_TextChanged);
             // 
             // label8
             // 
@@ -229,7 +229,7 @@
             this.label8.BackColor = System.Drawing.Color.Transparent;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(49)))), ((int)(((byte)(87)))));
-            this.label8.Location = new System.Drawing.Point(133, 144);
+            this.label8.Location = new System.Drawing.Point(126, 144);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(203, 31);
             this.label8.TabIndex = 2;

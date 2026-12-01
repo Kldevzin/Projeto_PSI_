@@ -2,10 +2,10 @@ C:\Users\inves\Desktop\PSI-1\projeto\projeto\bin\Debug\projeto.exe.config
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\bin\Debug\projeto.exe
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\bin\Debug\projeto.pdb
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.csproj.AssemblyReference.cache
+C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.CriarConta.resources
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.Form1.resources
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.Properties.Resources.resources
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.csproj.GenerateResource.cache
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.csproj.CoreCompileInputs.cache
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.exe
 C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.pdb
-C:\Users\inves\Desktop\PSI-1\projeto\projeto\obj\Debug\projeto.CriarConta.resources
